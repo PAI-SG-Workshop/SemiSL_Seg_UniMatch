@@ -1,0 +1,17 @@
+{
+ "name": "semi_unimatch",
+ "group": "SEMISL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the supervised-only reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.3004,
+ "chance": 0.2993,
+ "first10_loss": 0.96839,
+ "last10_loss": 0.2003,
+ "gpu_h": 0.07,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 16:32",
+ "notes": "UniMatch (Yang et al. 2023): FixMatch for segmentation (tau 0.95) with two strong image views (colour jitter, blur, CutMix) + a feature-perturbation stream (dropout 0.5 on encoder features); 502 labelled / 4525 unlabelled frames; 4000 steps; seed 777"
+}
